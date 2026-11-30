@@ -28,8 +28,7 @@ namespace SubscriptionTracker.ConsoleApp
             Console.WriteLine("1. View Subscriptions");
             Console.WriteLine("2. Add Subscription");
             Console.WriteLine("3. Delete Subscription");
-            Console.WriteLine("4. Mark Subscription as Paid");
-            Console.WriteLine("5. View Total Monthly Cost");
+            Console.WriteLine("4. View Total Monthly Cost");
             Console.WriteLine("0. Exit the Subscription App.\n");
 
             Console.WriteLine("Your selection: ");
@@ -48,9 +47,6 @@ namespace SubscriptionTracker.ConsoleApp
                     HandleDeleteSubscription();
                     break;
                 case "4":
-                    HandleMarkSubscriptionAsPaid();
-                    break;
-                case "5":
                     HandleViewTotalMonthlyCost();
                     break;
                 case "0":
@@ -165,22 +161,6 @@ namespace SubscriptionTracker.ConsoleApp
             {
                 Console.WriteLine($"Delete could not happen because you currently have no subscriptions with the ID - {subscriptionId}! ");
             }
-            Console.ReadKey();
-        }
-
-        private static void HandleMarkSubscriptionAsPaid()
-        {
-            int subscriptionId = ReadInt("Please enter the ID of the Subscription you want to mark as paid: ");
-
-            if (User.MarkAsPaid(subscriptionId))
-            {
-                Console.WriteLine($"Subscription with the ID - {subscriptionId} was marked as paid!");
-            }
-            else
-            {
-                Console.WriteLine($"Mark as paid operation could not happen because you currently have no subscriptions with the ID - {subscriptionId} or the subscription is already marked as paid! ");
-            }
-
             Console.ReadKey();
         }
 

@@ -1,5 +1,4 @@
-﻿using SubscriptionTracker.ConsoleApp.Domain.Enums;
-using SubscriptionTracker.ConsoleApp.Domain.SubscriptionManagement;
+﻿using SubscriptionTracker.ConsoleApp.Domain.SubscriptionManagement;
 
 namespace SubscriptionTracker.ConsoleApp.Domain
 {
@@ -47,21 +46,6 @@ namespace SubscriptionTracker.ConsoleApp.Domain
                 Subscriptions.Remove(subscription);
                 result = true;
             }
-            return result;
-        }
-
-
-        public bool MarkAsPaid(int subscriptionId) 
-        {
-            bool result = false;
-            var subscription = Subscriptions.FirstOrDefault(s => s.Id == subscriptionId);
-
-            if (subscription != null && subscription.SubscriptionStatus == SubscriptionStatus.Unpaid)
-            {
-                subscription.SubscriptionStatus = SubscriptionStatus.Paid;
-                result = true;
-            }
-
             return result;
         }
     }

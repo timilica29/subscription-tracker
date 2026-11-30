@@ -8,14 +8,12 @@ namespace SubscriptionTracker.ConsoleApp.Domain.SubscriptionManagement
         {
             Id = id;
             SubscriptionType = subscriptionType;
-            SubscriptionStatus = SubscriptionStatus.Unpaid;
             StartDate = startDate;
             Price = price;
         }
 
         public int Id { get; set; }
         public SubscriptionType SubscriptionType { get; set; }
-        public SubscriptionStatus SubscriptionStatus { get; set; }
         public DateOnly StartDate { get; set; }
         public Price Price { get; set; }
         public abstract string PlanName { get; }
@@ -40,7 +38,7 @@ namespace SubscriptionTracker.ConsoleApp.Domain.SubscriptionManagement
 
         public override string ToString()
         {
-            return $"{Id}, Name: {SubscriptionType.Name}, Plan: {PlanName}, Status: {SubscriptionStatus}, Start Date: {StartDate}, Price: {Price.SubscriptionPrice} {Price.Currency}";
+            return $"{Id}, Name: {SubscriptionType.Name}, Plan: {PlanName}, Start Date: {StartDate}, Price: {Price.SubscriptionPrice} {Price.Currency}";
         }
     }
 }
