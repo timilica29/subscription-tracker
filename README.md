@@ -1,11 +1,10 @@
 <h2>📋 Subscription Tracker</h2>
-<p>Built this app to replace my Excel spreadsheet for tracking monthly subscriptions - showing costs, due dates and payment status in one place. First version of this app is a Console App as I wanted to apply the OOP concepts I've learnt. My goal is to gradually evolve it into a full-stack ASP.NET MVC web application as I continue learning and expanding its functionality.</p>
+<p>Built this app to replace my Excel spreadsheet for tracking monthly subscriptions - showing costs and renewal dates in one place. First version of this app is a Console App as I wanted to apply the OOP concepts I've learnt. My goal is to gradually evolve it into a full-stack ASP.NET MVC web application as I continue learning and expanding its functionality.</p>
 <br>
 <h3>✅ Features</h3><hr>
 <ul>
-  <li>Add monthly or yearly subscriptions with name, price and due date</li>
+  <li>Add monthly or yearly subscriptions with name, price and start date</li>
   <li>View all active subscriptions with status</li>
-  <li>Mark subscriptions as paid</li>
   <li>Delete subscriptions with confirmation</li>
   <li>Calculate total monthly or yearly cost automatically</li>
   <li>Duplicate subscription prevention</li>
@@ -52,17 +51,17 @@ SubscriptionTracker.ConsoleApp/
   <li>ASP.NET MVC web interface with calendar UI</li>
   <li>Entity Framework Core + SQL Server</li>
   <li>User authentication with ASP.NET Identity</li>
-  <li>Automatic payment status update based on due date</li>
+  <li>Payment status (paid/pending) calculated from each billing date</li>
   <li>Monthly spending overview and upcoming payments</li>
 </ul>
 <br>
 <h3>🚀 How to run</h3><hr>
 <h5>PREREQUISITES</h5>
-<strong>.NET 8 SDK installed</strong>
+<strong>.NET 10 SDK installed</strong>
 <h5>Steps</h5>
 <ol>
   <li>git clone https://github.com/timilica29/subscription-tracker.git</li>
-  <li>cd subscription-tracker/SubscriptionTracker.ConsoleApp</li>
+  <li>cd subscription-tracker/SubscriptionTracker.Console</li>
   <li>dotnet run</li>
 </ol>
 <br>
