@@ -12,7 +12,7 @@
 <br>
 <h3>🛠 Tech stack</h3><hr>
 <ul>
-  <li>C#/.NET 8</li>
+  <li>C#/.NET 10</li>
   <li>Console application</li>
 </ul>
 <br>
