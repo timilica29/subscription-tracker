@@ -1,8 +1,9 @@
 ﻿namespace SubscriptionTracker.ConsoleApp.Domain.Enums
 {
-    public enum SubscriptionStatus
+    public enum PaymentStatus
     {
+        None,
         Paid,
-        Unpaid
+        Pending,
     }
 }

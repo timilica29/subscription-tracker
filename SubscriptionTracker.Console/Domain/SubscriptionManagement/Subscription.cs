@@ -36,6 +36,27 @@ namespace SubscriptionTracker.ConsoleApp.Domain.SubscriptionManagement
             return billingDate;
         }
 
+        public PaymentStatus GetPaymentStatusForMonth(DateOnly firstDayOfMonth, DateOnly today)
+        {
+            var billingDate = CalculateNextBillingDate(firstDayOfMonth);
+            PaymentStatus status;
+
+            if (firstDayOfMonth.Month != billingDate.Month || firstDayOfMonth.Year != billingDate.Year)
+            {
+                status = PaymentStatus.None;
+            }
+            else if(billingDate <= today)
+            {
+                status = PaymentStatus.Paid;
+            }
+            else
+            {
+                status = PaymentStatus.Pending;
+            }
+
+            return status;
+        }
+
         public override string ToString()
         {
             return $"{Id}, Name: {SubscriptionType.Name}, Plan: {PlanName}, Start Date: {StartDate}, Price: {Price.SubscriptionPrice} {Price.Currency}";

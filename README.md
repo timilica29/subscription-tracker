@@ -30,7 +30,7 @@ SubscriptionTracker.ConsoleApp/
 ├── Domain/
 │   ├── Enums/
 │   │   ├── Currency.cs
-│   │   └── SubscriptionStatus.cs
+│   │   └── PaymentStatus.cs
 │   │
 │   ├── SubscriptionManagement/
 │   │   ├── Subscription.cs
