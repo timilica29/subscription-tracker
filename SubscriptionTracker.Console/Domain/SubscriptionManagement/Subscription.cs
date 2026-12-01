@@ -45,7 +45,7 @@ namespace SubscriptionTracker.ConsoleApp.Domain.SubscriptionManagement
             {
                 status = PaymentStatus.None;
             }
-            else if(billingDate <= today)
+            else if (billingDate <= today)
             {
                 status = PaymentStatus.Paid;
             }

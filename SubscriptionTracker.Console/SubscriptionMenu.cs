@@ -66,10 +66,15 @@ namespace SubscriptionTracker.ConsoleApp
 
             if (userSubscriptions.Any())
             {
+                var today = DateOnly.FromDateTime(DateTime.Today);
+                var firstOfMonth = new DateOnly(today.Year, today.Month, 1);
+
                 Console.WriteLine("Your Subscriptions: \n");
-                foreach (var subscriptions in userSubscriptions)
+                foreach (var subscription in userSubscriptions)
                 {
-                    Console.WriteLine(subscriptions);
+                    var nextBillingDate = subscription.CalculateNextBillingDate(today);
+                    var paymentStatus = subscription.GetPaymentStatusForMonth(firstOfMonth, today);
+                    Console.WriteLine($"{subscription}, Current Month Payment Status: {paymentStatus}, Next Billing Date: {nextBillingDate}");
                     Console.WriteLine("---------------------------------------------------------------------------------------");
                 }
             }
